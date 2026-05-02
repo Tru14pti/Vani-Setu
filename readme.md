@@ -1,4 +1,4 @@
-# RST-MAS — Real-Time Speech Translation Multi-Agent System
+# Vani-Setu— Real-Time Speech Translation Multi-Agent System
 
 > **English → Hindi live speech translation powered by 4 AI agents coordinated through 6 Model Context Protocol (MCP) servers.**
 
@@ -22,7 +22,7 @@
 
 ## What this system does
 
-RST-MAS lets you speak in **English** into your laptop microphone and hear the translation played back in **Hindi** — all within a simple web interface running on your browser.
+Vani-Setu lets you speak in **English** into your laptop microphone and hear the translation played back in **Hindi** — all within a simple web interface running on your browser.
 
 Under the hood, your speech passes through a chain of four specialised AI agents:
 
